@@ -10,7 +10,6 @@
 - 🔭 Building end-to-end ML projects: from-scratch deep learning, RAG, MLOps, recommenders, LLM security and RL
 - 🧪 I evaluate honestly: held-out tests, baselines, and failure analysis in every README
 - 🌱 Currently exploring **LLM safety**, **agentic AI** and **production ML**
-- 💼 **Looking for AI/ML internship opportunities**
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/amruta-iti-271aa4234) · <!-- add your email: your.email@example.com -->
 
 ## 🛠️ Tech Stack
