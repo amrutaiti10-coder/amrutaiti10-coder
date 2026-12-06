@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Amrutha 👋</h1>
+<h1 align="center">Hi, I'm Amruta 👋</h1>
 <p align="center"><i>I build AI systems and I care whether they actually work.</i></p>
 
 <p align="center">
